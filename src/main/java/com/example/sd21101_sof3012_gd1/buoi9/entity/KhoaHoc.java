@@ -7,21 +7,25 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-
 @AllArgsConstructor
+@Entity
 @NoArgsConstructor
 @Getter
 @Setter
-@Entity
-@Table(name = "truong_hoc")
-public class TruongHoc {
+@Table(name = "khoa_hoc")
+public class KhoaHoc {
+
+    /*
+    * CREATE TABLE khoa_hoc (
+    id        INT IDENTITY(1,1) PRIMARY KEY,
+    ten       NVARCHAR(50)
+);
+GO*/
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "Id")
     private Integer id;
+    @Column(name = "ten")
+    private String ten;
 
-    @Column(name = "ten_truong")
-    private String tenTruong;
-
-    @Column(name = "dia_chi")
-    private String diaChi;
 }

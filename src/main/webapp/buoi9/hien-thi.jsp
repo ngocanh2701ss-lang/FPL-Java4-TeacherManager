@@ -12,17 +12,17 @@
     <title>Giảng viên hiển thị</title>
 </head>
 <body>
-    <h1>Thêm giảng viên</h1>
-<form action="/giang-vien/them" method="post">
-    Tên giảng viên: <input type="text" name="tenGiangVien"> <br>
-    Tuổi: <input type="number" name="tuoi"> <br>
-    Giới tính:
-    Nam: <input type="radio" name="gioiTinh" value="true">
-    Nữ: <input type="radio" name="gioiTinh" value="false"> <br>
-    Trường học:
-    <select name="truongId">
-        <c:forEach items="${listTruongHoc}" var="th">
-            <option value="${th.id}" label="${th.tenTruong}"></option>
+    <h1>Thêm giáo viên</h1>
+<form action="/giao-vien/them" method="post">
+    Tên giáo viên: <input type="text" name="ten"> <br>
+    Năm sinh: <input type="number" name="namSinh"> <br>
+    Tình trạng:
+    Hoạt động: <input type="radio" name="tinhTrang" value="true">
+    Không hoạt động: <input type="radio" name="tinhTrang" value="false"> <br>
+    Khoa học:
+    <select name="khoaHocId">
+        <c:forEach items="${listKhoaHoc}" var="kh">
+            <option value="${kh.id}" label="${kh.ten}"></option>
         </c:forEach>
     </select>
     <br>
@@ -33,26 +33,27 @@
     <thead>
         <tr>
             <th>Id</th>
-            <th>Tên giảng viên</th>
-            <th>Tuổi</th>
-            <th>Giới tính</th>
-            <th>Tên trường</th>
-            <th>Địa chỉ</th>
+            <th>Tên giáo viên</th>
+            <th>Năm sinh</th>
+            <th>Tình trạng</th>
+            <th>KhoaHoc.ten</th>
+<%--            <th>KhoaHoc.</th>--%>
+<%--            <th>Địa chỉ</th>--%>
             <th>Actions</th>
         </tr>
     </thead>
         <tbody>
-            <c:forEach items="${listGiangVien}" var="gv">
+            <c:forEach items="${listGiaoVien}" var="gv">
                 <tr>
                     <td>${gv.id}</td>
-                    <td>${gv.tenGiangVien}</td>
-                    <td>${gv.tuoi}</td>
-                    <td>${gv.gioiTinh == true ? "Nam" : "Nu"}</td>
-                    <td>${gv.truongHoc.tenTruong}</td>
-                    <td>${gv.truongHoc.diaChi}</td>
+                    <td>${gv.ten}</td>
+                    <td>${gv.namSinh}</td>
+                    <td>${gv.tinhTrang == true ? "1" : "0"}</td>
+                    <td>${gv.khoaHoc.ten}</td>
+<%--                    <td>${gv.truongHoc.diaChi}</td>--%>
                     <td>
-                        <a href="/giang-vien/xoa?id=${gv.id}">Xóa</a>
-                        <a href="/giang-vien/view-update?id=${gv.id}">view-update</a>
+                        <a href="/giao-vien/xoa?id=${gv.id}">Xóa</a>
+                        <a href="/giao-vien/view-update?id=${gv.id}">view update</a>
                     </td>
                 </tr>
             </c:forEach>

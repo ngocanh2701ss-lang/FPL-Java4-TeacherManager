@@ -10,36 +10,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f0387d39-95dd-4d83-8a9f-17ede663f25c" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/HelloServlet.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi11/controller/BacSiController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi11/entity/BacSi.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi11/entity/BenhVien.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi11/repository/BacSiRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi11/repository/BenhVienRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/GiangVienController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/TruongHocController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/GiangVien.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/TruongHoc.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/GiangVienRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/TruongHocRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/beans.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/persistence.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/buoi11/hien-thi.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/buoi11/view-update.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/buoi9/hien-thi.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/buoi9/view-update.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/gd1/hien-thi.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/gd1/phan-trang.jsp" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/webapp/gd1/view-update.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/GiangVienController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/GiaoVienController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/TruongHocController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/KhoaHocController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/GiangVien.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/GiaoVien.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/TruongHoc.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/KhoaHoc.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/GiangVienRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/GiaoVienRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/TruongHocRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/KhoaHocRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/util/HibernateConfigBuoi9.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/util/HibernateConfigBuoi9.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/buoi9/hien-thi.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/buoi9/hien-thi.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/buoi9/view-update.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/buoi9/view-update.jsp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,10 +43,10 @@
       </MavenGeneralSettings>
     </option>
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 2
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
   <component name="ProjectId" id="3BtUK1I78e1KIWpiFTD5USgqOvX" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -99,6 +79,8 @@
       </deployment>
       <server-settings>
         <option name="BASE_DIRECTORY_NAME" value="67c0d023-2f1a-4395-83b7-27dabec3b917" />
+        <option name="HTTP_PORT" value="8081" />
+        <option name="JNDI_PORT" value="1098" />
       </server-settings>
       <predefined_log_file enabled="true" id="Tomcat" />
       <predefined_log_file enabled="true" id="Tomcat Catalina" />
@@ -192,7 +174,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1775307797462</updated>
-      <workItem from="1775307801925" duration="8247000" />
+      <workItem from="1775307801925" duration="14386000" />
+      <workItem from="1775348890283" duration="1436000" />
     </task>
     <servers />
   </component>

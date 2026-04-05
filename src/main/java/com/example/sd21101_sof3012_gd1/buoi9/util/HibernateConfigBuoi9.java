@@ -1,7 +1,7 @@
 package com.example.sd21101_sof3012_gd1.buoi9.util;
 
-import com.example.sd21101_sof3012_gd1.buoi9.entity.GiangVien;
-import com.example.sd21101_sof3012_gd1.buoi9.entity.TruongHoc;
+import com.example.sd21101_sof3012_gd1.buoi9.entity.GiaoVien;
+import com.example.sd21101_sof3012_gd1.buoi9.entity.KhoaHoc;
 import org.hibernate.SessionFactory;
 import org.hibernate.boot.registry.StandardServiceRegistryBuilder;
 import org.hibernate.cfg.Configuration;
@@ -25,8 +25,8 @@ public class HibernateConfigBuoi9 {
         properties.put(Environment.SHOW_SQL, "true");
 
 //        conf.addAnnotatedClass(NhanVien.class);
-        conf.addAnnotatedClass(TruongHoc.class);
-        conf.addAnnotatedClass(GiangVien.class);
+        conf.addAnnotatedClass(KhoaHoc.class);
+        conf.addAnnotatedClass(GiaoVien.class);
 //        conf.addAnnotatedClass(MonHoc.class);
 //        conf.addAnnotatedClass(SanPham.class);
         conf.setProperties(properties);

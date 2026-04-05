@@ -1,59 +1,54 @@
 package com.example.sd21101_sof3012_gd1.buoi9.repository;
 
-import com.example.sd21101_sof3012_gd1.buoi9.entity.TruongHoc;
+import com.example.sd21101_sof3012_gd1.buoi9.entity.GiaoVien;
 import com.example.sd21101_sof3012_gd1.buoi9.util.HibernateConfigBuoi9;
 import org.hibernate.Session;
 
 import java.util.List;
 
-public class TruongHocRepository {
+public class GiaoVienRepository {
 
     private Session session = null;
 
-
-    public TruongHocRepository(){
-         session = HibernateConfigBuoi9.getFACTORY().openSession();
-    }
-    public List<TruongHoc> getAll(){
-        return session.createQuery("FROM TruongHoc th").list();
-
+    public GiaoVienRepository() {
+        session = HibernateConfigBuoi9.getFACTORY().openSession();
     }
 
-    public void themTruongHoc(TruongHoc truongHoc){
+    public List<GiaoVien> getAll() {
+        return session.createQuery("FROM GiaoVien gv").list();
+    }
+
+    public GiaoVien getById(Integer id){
+        return  session.find(GiaoVien.class, id);
+    }
+
+    public void themGiaoVien(GiaoVien giaoVien){
         try {
             session.getTransaction().begin();
-            session.save(truongHoc);
+            session.save(giaoVien);
             session.getTransaction().commit();
-        } catch (Exception e) {
+        } catch (RuntimeException e) {
             e.printStackTrace();
             session.getTransaction().rollback();
         }
     }
-
-    public void xoaTruongHoc(Integer id){
+    public void xoaGiaoVien(Integer id){
         try {
             session.getTransaction().begin();
             session.delete(this.getById(id));
             session.getTransaction().commit();
-        } catch (Exception e) {
+        } catch (RuntimeException e) {
             e.printStackTrace();
             session.getTransaction().rollback();
         }
-    }
-    public TruongHoc getById(Integer id){
-        return session.find(TruongHoc.class, id);
-    }
-
-    public void suaTruongHoc(TruongHoc truongHoc){
+    } public void suaGiaoVien(GiaoVien GiaoVien){
         try {
             session.getTransaction().begin();
-            session.merge(truongHoc);
+            session.merge(GiaoVien);
             session.getTransaction().commit();
-        } catch (Exception e) {
+        } catch (RuntimeException e) {
             e.printStackTrace();
             session.getTransaction().rollback();
         }
     }
-
-
 }

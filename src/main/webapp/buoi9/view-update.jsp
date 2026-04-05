@@ -9,24 +9,24 @@
 <%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <html>
 <head>
-    <title>Sửa giảng viên</title>
+    <title>Sửa giáo viên</title>
 </head>
 <body>
 
 
-<h1>Sửa giảng viên</h1>
-<form action="/giang-vien/sua" method="post">
-    Id: <input type="text" name="id" value="${giangVien.id}" readonly>
-    Tên giảng viên: <input type="text" name="tenGiangVien" value="${giangVien.tenGiangVien}"> <br>
-    Tuổi: <input type="number" name="tuoi" value="${giangVien.tuoi}"> <br>
-    Giới tính:
-    Nam: <input type="radio" name="gioiTinh" value="true" ${giangVien.gioiTinh == true ? "checked" : ""}>
-    Nữ: <input type="radio" name="gioiTinh" value="false" ${giangVien.gioiTinh == false ? "checked" : ""}> <br>
+<h1>Sửa giáo viên</h1>
+<form action="/giao-vien/sua" method="post">
+    Id: <input type="text" name="id" value="${giaoVien.id}" readonly>
+    Tên giáo viên: <input type="text" name="ten" value="${giaoVien.ten}"> <br>
+    Năm sinh: <input type="number" name="namSinh" value="${giaoVien.namSinh}"> <br>
+    Tình trạng:
+    Hoạt động: <input type="radio" name="tinhTrang" value="true" ${giaoVien.tinhTrang == true ? "checked" : ""}>
+    Không Hoạt động: <input type="radio" name="tinhTrang" value="false" ${giaoVien.tinhTrang == false ? "checked" : ""}> <br>
     Tên trường:
-    Trường học:
-    <select name="truongId">
-        <c:forEach items="${listTruongHoc}" var="th">
-            <option value="${th.id}" label="${th.tenTruong}" ${giangVien.truongHoc.id == th.id ? "selected" : ""}></option>
+    Khoa học:
+    <select name="khoaHocId">
+        <c:forEach items="${listKhoaHoc}" var="kh">
+            <option value="${kh.id}" label="${kh.ten}" ${giaoVien.khoaHoc.id == kh.id ? "selected" : ""}></option>
         </c:forEach>
     </select>
     <br>
