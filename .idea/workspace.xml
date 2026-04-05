@@ -9,18 +9,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f0387d39-95dd-4d83-8a9f-17ede663f25c" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/GiangVienController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/GiaoVienController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/TruongHocController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/controller/KhoaHocController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/GiangVien.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/GiaoVien.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/TruongHoc.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/entity/KhoaHoc.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/GiangVienRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/GiaoVienRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/TruongHocRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/repository/KhoaHocRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/util/HibernateConfigBuoi9.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/sd21101_sof3012_gd1/buoi9/util/HibernateConfigBuoi9.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/buoi9/hien-thi.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/buoi9/hien-thi.jsp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/webapp/buoi9/view-update.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/buoi9/view-update.jsp" afterDir="false" />
-    </list>
+    <list default="true" id="f0387d39-95dd-4d83-8a9f-17ede663f25c" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -175,7 +164,7 @@
       <option name="presentableId" value="Default" />
       <updated>1775307797462</updated>
       <workItem from="1775307801925" duration="14386000" />
-      <workItem from="1775348890283" duration="1436000" />
+      <workItem from="1775348890283" duration="1800000" />
     </task>
     <servers />
   </component>
